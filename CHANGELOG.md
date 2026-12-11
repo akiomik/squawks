@@ -7,6 +7,11 @@ and this project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 
 ## [Unreleased]
 
+### Security
+
+- Use Go 1.27.5 for CI and release builds, which fixes vulnerabilities in the standard library's `net/http` and `encoding/json` that the HTTP client reaches (GO-2026-6859, GO-2026-7038, GO-2026-7049, GO-2026-7051, GO-2026-7052).
+- Update golang.org/x/net to v0.64.0 for GO-2026-7051 and GO-2026-7052. It requires Go 1.26, so building the project now needs Go 1.26 or later.
+
 ## [0.3.1] - 2026-10-22
 
 ### Changed
