@@ -7,10 +7,19 @@ and this project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 
 ## [Unreleased]
 
+## [0.3.2] - 2026-12-11
+
+This release rebuilds squawks to fix vulnerabilities in Go and golang.org/x/net that v0.3.1 carries.
+
+### Changed
+
+- Require Go 1.26 or later to build the project, and use Go 1.27.5 for CI and release builds.
+- Update Resty to v2.17.2 and pflag to v1.1.0.
+
 ### Security
 
 - Use Go 1.27.5 for CI and release builds, which fixes vulnerabilities in the standard library's `net/http` and `encoding/json` that the HTTP client reaches (GO-2026-6859, GO-2026-7038, GO-2026-7049, GO-2026-7051, GO-2026-7052).
-- Update golang.org/x/net to v0.64.0 for GO-2026-7051 and GO-2026-7052. It requires Go 1.26, so building the project now needs Go 1.26 or later.
+- Update golang.org/x/net to v0.64.0 for GO-2026-7051 and GO-2026-7052. It requires Go 1.26, which is why the project now needs Go 1.26 to build.
 
 ## [0.3.1] - 2026-10-22
 
@@ -71,7 +80,8 @@ and this project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 
 - Initial release of the old tweet search CLI with CSV export, date and account filters, language and tweet type filters, and guest token rotation.
 
-[Unreleased]: https://github.com/akiomik/squawks/compare/v0.3.1...HEAD
+[Unreleased]: https://github.com/akiomik/squawks/compare/v0.3.2...HEAD
+[0.3.2]: https://github.com/akiomik/squawks/compare/v0.3.1...v0.3.2
 [0.3.1]: https://github.com/akiomik/squawks/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/akiomik/squawks/compare/v0.2.1...v0.3.0
 [0.2.1]: https://github.com/akiomik/squawks/compare/v0.2.0...v0.2.1
