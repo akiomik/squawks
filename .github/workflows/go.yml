@@ -5,6 +5,10 @@ on:
     branches: [ main ]
   pull_request:
     branches: [ main ]
+  # A new vulnerability in Go or a dependency shows up here even in a week
+  # without commits.
+  schedule:
+    - cron: '41 3 * * 2'
 
 jobs:
 
